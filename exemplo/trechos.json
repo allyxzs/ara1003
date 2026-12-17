@@ -1,0 +1,39 @@
+{
+  "reaches": [
+    {
+      "reach": "Foz Serena",
+      "flood": 8.4,
+      "erosion": 6.1,
+      "pollution": 7.2,
+      "drought": 2.0
+    },
+    {
+      "reach": "Bridge km 42",
+      "flood": 7.1,
+      "erosion": 5.4,
+      "pollution": 4.8,
+      "drought": 2.9
+    },
+    {
+      "reach": "Porto Baixo",
+      "flood": 5.6,
+      "erosion": 4.2,
+      "pollution": 6.8,
+      "drought": 3.4
+    },
+    {
+      "reach": "Upper Verde",
+      "flood": 2.8,
+      "erosion": 3.1,
+      "pollution": 1.9,
+      "drought": 4.6
+    },
+    {
+      "reach": "Cachoeira Alta",
+      "flood": 1.9,
+      "erosion": 5.9,
+      "pollution": 1.2,
+      "drought": 5.8
+    }
+  ]
+}
