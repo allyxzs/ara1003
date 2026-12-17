@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="River risk by reach">
+<rect width="880" height="460" fill="#180f04"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#fff7ed">ARA 1003 — Overall river risk by reach (0-10)</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#fed7aa">Foz Serena</text><rect x="240" y="86" width="341.6" height="34" rx="9" fill="#f97316"/><text x="593.6" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">6.57 high</text>
+<text x="40" y="172" font-family="monospace" font-size="16" fill="#fed7aa">Bridge km 42</text><rect x="240" y="150" width="284.4" height="34" rx="9" fill="#facc15"/><text x="536.4" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5.47 moderate</text>
+<text x="40" y="236" font-family="monospace" font-size="16" fill="#fed7aa">Porto Baixo</text><rect x="240" y="214" width="271.4" height="34" rx="9" fill="#facc15"/><text x="523.4" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">5.22 moderate</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#fed7aa">Cachoeira Alta</text><rect x="240" y="278" width="172.1" height="34" rx="9" fill="#facc15"/><text x="424.1" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">3.31 moderate</text>
+<text x="40" y="364" font-family="monospace" font-size="16" fill="#fed7aa">Upper Verde</text><rect x="240" y="342" width="151.8" height="34" rx="9" fill="#22c55e"/><text x="403.8" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">2.92 low</text>
+</svg>
